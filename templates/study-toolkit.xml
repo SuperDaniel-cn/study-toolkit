@@ -1,0 +1,33 @@
+<Container version="2">
+  <Name>StudyToolbox</Name>
+  <Repository>kejueai/study-toolkit:latest</Repository>
+  <Registry>https://hub.docker.com/r/kejueai/study-toolkit</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Icon>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/icon.png</Icon>
+  <Overview>
+Kejue Study Toolbox (学习工具箱) is a local-first study workspace for PDF/EPUB reading, inline AI Q&amp;A with citations, and FSRS flashcards.
+
+The container does not publish a local web port. After it is running, open the container console and run: st-admin pair
+Then open https://kejueai.cn/studytoolkit/ and enter the pairing code.
+  </Overview>
+  <Support>https://github.com/SuperDaniel-cn/study-toolkit/issues</Support>
+  <Project>https://github.com/SuperDaniel-cn/study-toolkit</Project>
+  <TemplateURL>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/templates/study-toolkit.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/README.md</ReadMe>
+  <Category>Tools:Utilities</Category>
+  <ExtraSearchTerms>study toolkit kejue 学习工具箱 PDF EPUB FSRS flashcards spaced repetition NAS</ExtraSearchTerms>
+  <Requires>A host folder that already contains your PDF/EPUB library.</Requires>
+  <Changes>Initial Community Applications template for the headless Study Toolbox container.</Changes>
+  <Date>2026-12-10</Date>
+  <MinVer>6.12</MinVer>
+  <License>Proprietary</License>
+  <Screenshot>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/02-%E9%87%8D%E6%8E%92%E4%B8%8E%E5%85%AC%E5%BC%8F%E9%AB%98%E4%BA%AE.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/14-%E6%89%AB%E7%A0%81%E9%85%8D%E5%AF%B9.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/15-%E6%89%8B%E6%9C%BA%E5%A4%8D%E4%B9%A0.jpg</Screenshot>
+  <Config Name="Library" Target="/library" Default="/mnt/user/study-toolkit/library" Mode="rw" Description="Host folder that already contains your books (PDF/EPUB). Original files are not rewritten." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/study-toolkit" Mode="rw" Description="Container working data (pairing, progress). Keep this separate from the library folder." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="PUID" Target="PUID" Default="" Description="Optional. Leave empty to match the library folder owner. Set a numeric UID only if you need a specific user." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="PGID" Target="PGID" Default="" Description="Optional. Leave empty to match the library folder owner. Set a numeric GID only if you need a specific group." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+</Container>

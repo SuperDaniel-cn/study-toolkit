@@ -137,5 +137,6 @@ Kejue Study Toolbox is built by an independent solo founder (One-Person Company)
   * Desktop: Windows (64-bit) and macOS (Apple Silicon only; no Intel Mac or Linux GUI builds).
   * Linux / Server: Headless Docker / NAS container image (see the official website for deployment guides).
 * Self-Hosting (Docker / NAS): Check the official website for container deployment guides and setup instructions.
+* Unraid: This repository also ships the Community Applications template (`templates/study-toolkit.xml`). After the listing is accepted, install from the Apps tab. The container has no local web port; pair with `st-admin pair` and open [https://kejueai.cn/studytoolkit/](https://kejueai.cn/studytoolkit/).
 
 > *Note: Currently, the official website and primary interface screenshots are in Chinese, while the underlying workflow supports English academic literature, bilingual translation, and custom LLM configurations.*

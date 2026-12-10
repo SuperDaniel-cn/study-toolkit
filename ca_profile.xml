@@ -1,0 +1,11 @@
+<CommunityApplications>
+  <Profile>
+This repository hosts public documentation and Unraid Community Applications templates for Kejue Study Toolbox (学习工具箱). The container image is on Docker Hub as kejueai/study-toolkit.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/icon.png</Icon>
+  <WebPage>https://kejueai.cn</WebPage>
+  <Forum>https://github.com/SuperDaniel-cn/study-toolkit/issues</Forum>
+  <Photo>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/02-%E9%87%8D%E6%8E%92%E4%B8%8E%E5%85%AC%E5%BC%8F%E9%AB%98%E4%BA%AE.png</Photo>
+  <Photo>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/14-%E6%89%AB%E7%A0%81%E9%85%8D%E5%AF%B9.png</Photo>
+  <Photo>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/15-%E6%89%8B%E6%9C%BA%E5%A4%8D%E4%B9%A0.jpg</Photo>
+</CommunityApplications>
