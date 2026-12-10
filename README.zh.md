@@ -1,6 +1,6 @@
 # 【学习工具箱】 本地优先的深度阅读工具：PDF 重排 + AI 伴读 + 闪卡复习
 
-**[English](README.md) | 中文**
+[English](README.md) | 中文
 
 [![Windows](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://update.kejueai.cn/st/windows) [![macOS](https://img.shields.io/badge/macOS-Apple_Silicon-000000?style=for-the-badge&logo=apple&logoColor=white)](https://update.kejueai.cn/st/mac) [![Docker](https://img.shields.io/badge/Docker-x86%20%2F%20ARM-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/r/kejueai/study-toolkit) [![Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-kejueai.cn-1a73e8?style=for-the-badge)](https://kejueai.cn)
 
@@ -65,6 +65,12 @@
 由此诞生出各类抗遗忘的复习工具，但回想学生时代，最好的工具一直伴随我们成长。
 
 每个学生都经历过的考试就是最好的间隔测试，但 AI 时代，我们可以更个性化。读到重点随手摘录下来，一键交给 AI 生成测试题：
+
+FSRS 调度技术细节：
+* 算法与实现库：基于官方 Rust 库 [`fsrs`](https://crates.io/crates/fsrs)（`fsrs-rs` `6.6.2`），使用 FSRS-6 算法。以复习日志作为唯一真实来源（Source of Truth），每次直接从日志重放计算间隔，不在卡片上固化参数。
+* 参数权重：始终采用官方默认的 21 个参数（`FSRS::default()`），暂不提供个人参数拟合优化器（Optimizer）。
+* 目标保留率：默认 90%（`0.9`），支持在「设置 → 复习」中按每个资源库独立调整（范围 70%～99%）。
+* 复习机制：标准 4 档评分（Again / Hard / Good / Easy），无间隔扰动（fuzz），无 Anki 式的当天短期步长；到期按整天计算（最短 1 天）。同一学习日内连续复习会记录 `delta_t = 0`，下次到期仍按整天调度。
 
 ![看到重点直接划词提取，阅读心流不间断](images/07-划词摘录.png)
 
@@ -131,5 +137,9 @@
 ---
 
 官网与下载：[https://kejueai.cn](https://kejueai.cn)
+
+* 支持平台：
+  * 桌面端：Windows（64 位）、macOS（仅 Apple 芯片，暂无 Intel Mac 及 Linux 窗口版）。
+  * Linux / NAS：提供无窗口 Docker 容器版（部署说明见官网）。
 
 桌面版直接安装，有 NAS 或私有服务器的同学也可以在官网看容器版说明，欢迎体验。
