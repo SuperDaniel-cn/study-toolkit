@@ -7,10 +7,16 @@
   <Privileged>false</Privileged>
   <Icon>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/icon.png</Icon>
   <Overview>
-Kejue Study Toolbox (学习工具箱) is a local-first study workspace for PDF/EPUB reading, inline AI Q&amp;A with citations, and FSRS flashcards.
+Kejue Study Toolbox (学习工具箱) is a local-first study workspace for PDF/EPUB reading, inline AI Q&amp;A with citations, and FSRS-6 spaced repetition flashcards.
 
-The container does not publish a local web port. After it is running, open the container console and run: st-admin pair
-Then open https://kejueai.cn/studytoolkit/ and enter the pairing code.
+How to connect (No Local Web Port):
+1. Start the container, click its icon in Unraid → Console, and run: st-admin pair
+2. Open https://kejueai.cn/studytoolkit/ in your desktop or mobile browser and enter the pairing code.
+
+Privacy &amp; Data:
+Your books (/library), progress, and flashcards (/data) stay on your NAS. The web portal uses end-to-end encrypted (E2EE) pairing/relay so you can study on mobile without exposing ports or configuring a public IP.
+
+Note: The UI is currently in Chinese (supports English PDF/EPUB papers and bilingual reading). Free for local/BYO-API use; optional paid cloud relay is available for remote reading on the go.
   </Overview>
   <Support>https://github.com/SuperDaniel-cn/study-toolkit/issues</Support>
   <Project>https://github.com/SuperDaniel-cn/study-toolkit</Project>
