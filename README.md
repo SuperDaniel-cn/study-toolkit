@@ -140,3 +140,5 @@ Kejue Study Toolbox is built by an independent solo founder (One-Person Company)
 * Unraid: This repository also ships the Community Applications template (`templates/study-toolkit.xml`). After the listing is accepted, install from the Apps tab. The container has no local web port; pair with `st-admin pair` and open [https://kejueai.cn/studytoolkit/](https://kejueai.cn/studytoolkit/).
 
 > *Note: Currently, the official website and primary interface screenshots are in Chinese, while the underlying workflow supports English academic literature, bilingual translation, and custom LLM configurations.*
+
+This repository is licensed under the MIT License. That license covers the documentation, Unraid Community Applications templates, and other files in this public repository. The Kejue Study Toolbox desktop application and container image are separate proprietary products.

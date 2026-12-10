@@ -145,3 +145,5 @@ FSRS 调度技术细节：
 桌面版直接安装，有 NAS 或私有服务器的同学也可以在官网看容器版说明，欢迎体验。
 
 Unraid：本仓库同时提供应用商店模板（`templates/study-toolkit.xml`）。上架后可在 Apps 里一键安装。容器不开放本机网页端口；启动后在容器终端执行 `st-admin pair`，再到 [https://kejueai.cn/studytoolkit/](https://kejueai.cn/studytoolkit/) 输入配对码。
+
+本仓库采用 MIT 许可，覆盖文档、Unraid 应用商店模板以及仓库内其他文件。学习工具箱的桌面客户端和容器镜像是单独的专有软件，不在这份 MIT 许可范围内。
