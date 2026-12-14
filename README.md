@@ -2,6 +2,8 @@
 
 # Kejue Study Toolbox (学习工具箱)
 
+**学习工具箱｜内网可用的 AI 阅读器（PDF/EPUB），支持 MDX 查词、划词与闪卡制作**
+
 English | [中文](README.zh.md)
 
 A Local-First AI PDF Reader, Academic Reflow Engine & FSRS Spaced Repetition Workspace for Deep Learning.
