@@ -2,19 +2,21 @@
   <Name>StudyToolbox</Name>
   <Repository>kejueai/study-toolkit:latest</Repository>
   <Registry>https://hub.docker.com/r/kejueai/study-toolkit</Registry>
-  <Network>bridge</Network>
+  <Network>host</Network>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
   <Icon>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/icon.png</Icon>
   <Overview>
 Kejue Study Toolbox (学习工具箱) is a local-first study workspace for PDF/EPUB reading, inline AI Q&amp;A with citations, and FSRS-6 spaced repetition flashcards.
 
-How to connect (No Local Web Port):
-1. Start the container, click its icon in Unraid → Console, and run: st-admin pair
-2. Open https://kejueai.cn/studytoolkit/ in your desktop or mobile browser and enter the pairing code.
+How to connect:
+1. Start the container, then open http://YOUR-NAS-IP:39200 in a browser on the same home or office network. The local setup page explains how to use the app and gives you a pairing code.
+2. Enter that code at https://kejueai.cn/studytoolkit/. Keep the local setup page off the public internet and do not put it behind a reverse proxy.
+
+This template uses host networking, so the container listens on the Setup Port below directly. If port 39200 is already in use, change Setup Port to another free port.
 
 Privacy &amp; Data:
-Your books (/library), progress, and flashcards (/data) stay on your NAS. The web portal uses end-to-end encrypted (E2EE) pairing/relay so you can study on mobile without exposing ports or configuring a public IP.
+Your books (/library), progress, and flashcards (/data) stay on your NAS. The study page uses end-to-end encrypted pairing and a secure relay, so the local setup port never needs to be exposed to the internet.
 
 Note: The UI is currently in Chinese (supports English PDF/EPUB papers and bilingual reading). Free for local/BYO-API use; optional paid cloud relay is available for remote reading on the go.
   </Overview>
@@ -34,6 +36,7 @@ Note: The UI is currently in Chinese (supports English PDF/EPUB papers and bilin
   <Screenshot>https://raw.githubusercontent.com/SuperDaniel-cn/study-toolkit/main/images/15-%E6%89%8B%E6%9C%BA%E5%A4%8D%E4%B9%A0.jpg</Screenshot>
   <Config Name="Library" Target="/library" Default="/mnt/user/study-toolkit/library" Mode="rw" Description="Host folder that already contains your books (PDF/EPUB). Original files are not rewritten." Type="Path" Display="always" Required="true" Mask="false"/>
   <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/study-toolkit" Mode="rw" Description="Container working data (pairing, progress). Keep this separate from the library folder." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Setup Port" Target="STUDY_SETUP_PORT" Default="39200" Description="Local setup page port on your home or office network (host networking). Change it if 39200 is already in use. Never expose this port to the internet." Type="Variable" Display="always" Required="true" Mask="false"/>
   <Config Name="PUID" Target="PUID" Default="" Description="Optional. Leave empty to match the library folder owner. Set a numeric UID only if you need a specific user." Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="PGID" Target="PGID" Default="" Description="Optional. Leave empty to match the library folder owner. Set a numeric GID only if you need a specific group." Type="Variable" Display="advanced" Required="false" Mask="false"/>
 </Container>
